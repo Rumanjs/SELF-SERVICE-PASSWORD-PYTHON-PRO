@@ -1,0 +1,27 @@
+[
+  {
+    "username": "Syed Hidayath",
+    "email": "syedhidayath17ab@gmail.com",
+    "password": "scrypt:32768:8:1$r8nHyrMW9cLf8XLp$5db98e7299f4c651cd6d40b89c4b8fb09c7eabe187bd9067a9f5315f58818d1d9a0b5e81068c99415a4c874bc72af8edd76fe435805c5f1f59d1723b8ace42ae"
+  },
+  {
+    "username": "Ruman",
+    "email": "ruman.js2006@gmail.com",
+    "password": "scrypt:32768:8:1$icCJ9VFxNNFPAmSB$32c2ce882108d4b7307cb702eadd0fb99e4298220db5d38a64e96bcb5569751a1631225070e157d3677360d62346456ee0f55b5e45c24324dae494152c47d763"
+  },
+  {
+    "username": "testuser",
+    "email": "test@example.com",
+    "password": "scrypt:32768:8:1$gso9J3UpuH7bJzCx$4e790e5aff1a23dab9f1f1eb5206ae80ce37331424020a2a822abdcd085c05d3d0a79439891779f8000caf52907b0b4a8855840aa2174bad070bb3bb15bc8c02"
+  },
+  {
+    "username": "testuser2",
+    "email": "test2@example.com",
+    "password": "scrypt:32768:8:1$INS3qZBAgWr0r39j$1fa1054c1a9bd31de3159d8e9c857e14c4dfa2bebd93245769eb6ecb9c84a9b1a8172475adb70aba00c03a5d4b833ed2ec476de6f09a044aea3e0ecdf63eab83"
+  },
+  {
+    "username": "Jayachandran",
+    "email": "Jaya12@gmail.com",
+    "password": "scrypt:32768:8:1$XIfOLy1fE7HiBreu$fc0fe16c9f76b52f93c892dc607b827074c89162341bcc845fa928543d0fa67650efe4cee37ac5e28f92ba021ea1b676ae6cc7a7509a9b3337c039738bf403d1"
+  }
+]

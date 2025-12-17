@@ -1,0 +1,74 @@
+<!doctype html>
+<html data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Welcome</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .dark-mode-toggle {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 10;
+    }
+    body {
+      transition: background 0.3s, color 0.3s;
+    }
+    [data-bs-theme="light"] body{background:linear-gradient(135deg,#667eea,#764ba2);min-height:100vh;display:flex;align-items:center;justify-content:center}
+    [data-bs-theme="dark"] body{background:linear-gradient(135deg,#2c3e50,#34495e);min-height:100vh;display:flex;align-items:center;justify-content:center}
+    [data-bs-theme="dark"] .box{background:#495057;border-color:#6c757d}
+    .box{background:#fff;padding:30px;border-radius:14px;max-width:700px;width:100%;box-shadow:0 20px 60px rgba(0,0,0,.2)}
+  </style>
+</head>
+<body>
+  <!-- Dark Mode Toggle -->
+  <button class="btn btn-outline-light dark-mode-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+  <div class="box">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+      <div>
+        <h1 style="margin-bottom:6px">Welcome, {{ user.username }}</h1>
+        <p class="text-muted">Logged in as <strong>{{ user.email }}</strong></p>
+      </div>
+      <div>
+        <a href="/logout" class="btn btn-outline-danger">Logout</a>
+      </div>
+    </div>
+
+    <div class="row mb-4">
+      <div class="col-md-12">
+        <div class="card mb-3" style="overflow:hidden">
+          <img src="https://images.unsplash.com/photo-1521747116042-5a810fda9664?auto=format&fit=crop&w=1200&q=60" class="card-img-top" alt="Security illustration">
+          <div class="card-body text-center">
+            <h5 class="card-title">Hello, {{ user.username.split(' ')[0] if user.username else 'User' }}!</h5>
+            <p class="card-text">Welcome to your security dashboard. From here you can manage your account and requests.</p>
+            <a href="/profile" class="btn btn-primary"><i class="fas fa-user"></i> View Profile</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr>
+    <p class="text-muted small">Note: For demo purposes OTPs may be shown on-screen. In production they should be delivered via email or SMS.</p>
+  </div>
+
+  <script>
+    function toggleDarkMode() {
+      const html = document.documentElement;
+      const toggleBtn = document.querySelector('.dark-mode-toggle');
+      if (html.getAttribute('data-bs-theme') === 'light') {
+        html.setAttribute('data-bs-theme', 'dark');
+        toggleBtn.innerHTML = '☀️ Light Mode';
+        toggleBtn.classList.remove('btn-outline-light');
+        toggleBtn.classList.add('btn-outline-dark');
+      } else {
+        html.setAttribute('data-bs-theme', 'light');
+        toggleBtn.innerHTML = '🌙 Dark Mode';
+        toggleBtn.classList.remove('btn-outline-dark');
+        toggleBtn.classList.add('btn-outline-light');
+      }
+    }
+  </script>
+</body>
+</html>
